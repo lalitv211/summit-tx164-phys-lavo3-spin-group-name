@@ -1,0 +1,3 @@
+c1 (6 points, FINAL ANSWER): Gives the spin space group as L62.2.6 GM4+ (GM4+ may be written as Γ4+).
+c2 (2 points): States that the operations keeping the moments are 1, the twofold axis along b, inversion and the mirror perpendicular to b, while the other four coset representatives of Pnma reverse them.
+c3 (2 points): Identifies the O(1) representation as the even Γ-point irrep with character +1 only on the twofold axis along b (B2g of mmm).

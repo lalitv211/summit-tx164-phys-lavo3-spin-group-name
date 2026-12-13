@@ -1,0 +1,14 @@
+LaVO$_3$ orders antiferromagnetically a few kelvin above the orbital-ordering transition at which it turns monoclinic. In that narrow window the crystal is still orthorhombic, space group $Pnma$ (No. 62) in its standard setting, and the magnetic cell coincides with the crystallographic cell. The four V$^{3+}$ ions of the cell occupy Wyckoff position 4b and carry collinear moments:
+
+| V site | $x$ | $y$ | $z$ | moment |
+|---|---|---|---|---|
+| 1 | 0 | 0 | 1/2 | $+\mathbf{m}$ |
+| 2 | 1/2 | 0 | 0 | $-\mathbf{m}$ |
+| 3 | 0 | 1/2 | 1/2 | $+\mathbf{m}$ |
+| 4 | 1/2 | 1/2 | 0 | $-\mathbf{m}$ |
+
+La and O carry no moment, and spin-orbit coupling is neglected, so that spin rotations act independently of the lattice operations.
+
+The collinear spin space groups are named here as Xiao, Zhao, Li, Shindou and Song name them (Phys. Rev. X 14, 031037 (2024)): the letter L, the parent space-group number, the type index and the running index separated by dots, then, after a space, the label with its parity sign of the irreducible representation from which the O(1) representation is induced, written with GM for $\Gamma$. In that nomenclature the A-type arrangement on the same four sites, with moments $+\mathbf{m}$, $+\mathbf{m}$, $-\mathbf{m}$, $-\mathbf{m}$ on sites 1 to 4, belongs to L62.2.2 GM2+.
+
+Under the same nomenclature, which spin space group describes the C-type structure in the table?
